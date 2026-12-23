@@ -27,7 +27,7 @@ Toma 2 es un juego para doblar escenas entre amigos. Eliges un clip, se reparten
 
 La app hace la parte pesada: saca el guion del clip, separa las voces del fondo y te marca cuándo entrar. Tú pones la voz (y las ganas de hacer el ridículo).
 
-Todo ocurre en tu PC. No hay cuentas y tus clips no se suben a ningún sitio.
+Pueden jugar en el mismo PC o cada quien desde su casa, en una sala con código. No hay cuentas, y lo pesado se hace en tu PC.
 
 ## 🍿 Cómo se juega
 
@@ -90,6 +90,7 @@ La escena entera con sus voces, la música y los efectos del clip. También pued
 ## ✨ Lo que puedes hacer
 
 - **Solo o con hasta ocho personas** en el mismo PC. La app avisa a quién le toca el micro.
+- **Salas en línea, en pruebas:** abres una sala, pasas el código y graban por turnos, cada quien en su casa. El estreno empieza a la vez para todos.
 - **Doblar a un solo personaje:** los demás conservan su voz original.
 - **Usar casi cualquier clip:** MP4, MKV o WebM, y también los ZIP de doblaje ya preparados.
 - **Traducir el guion al español** desde inglés, portugués o japonés, sin conexión.
@@ -102,9 +103,18 @@ La escena entera con sus voces, la música y los efectos del clip. También pued
 
 ## 🎟️ Instalar
 
-1. Entra en **[la página de descargas](https://github.com/Im-ZGhosty/toma2/releases)** y baja `Toma2-<versión>-instalador.exe`. Pesa cerca de 1 GB porque trae todo lo que necesita para funcionar sin internet.
+1. Entra en **[la página de descargas](https://github.com/Im-ZGhosty/toma2/releases)** y baja `Toma2-<versión>-instalador.exe`. Pesa unos 30 MB.
 2. Antes de abrirlo, haz clic derecho sobre él, elige **Propiedades**, marca **Desbloquear** y pulsa **Aceptar**.
-3. Ábrelo y pulsa **Instalar**. No pide permisos de administrador.
+3. Ábrelo, elige qué te llevas y pulsa **Instalar**. Lo que marques se descarga en ese momento: cerca de 1 GB con todo. No pide permisos de administrador.
+
+| Qué | Descarga | Para |
+|---|---|---|
+| Video y sonido | 62 MB | Abrir clips y exportar el estreno. Es lo único obligatorio. |
+| Transcripción | 540 MB | Escribir el guion a partir del audio |
+| Traducción | 323 MB | Pasar el guion al español |
+| Separar voces | 95 MB | Quitar la voz, dejar el fondo y saber quién habla |
+
+Si se va el internet, sigue solo desde donde iba. Lo que dejes fuera te lo ofrece la app la primera vez que lo necesites. Los archivos de `herramientas-1` los baja ella: no hace falta que los toques.
 
 <div align="center">
 <img src="docs/demo-instalador.gif" alt="El instalador de Toma 2, con forma de entrada de cine" width="75%">
@@ -120,7 +130,7 @@ La escena entera con sus voces, la música y los efectos del clip. También pued
 ## 💻 Qué necesitas
 
 - Windows 10 u 11 de 64 bits.
-- Unos 3 GB libres.
+- Unos 3 GB libres para tenerlo todo, e internet para instalarla.
 - Un micrófono, y mejor con audífonos.
 - Un clip corto: entre 30 segundos y 2 minutos va perfecto.
 
@@ -131,7 +141,8 @@ Preparar una escena usa bastante el procesador. Un clip de 20 segundos tarda má
 - [x] Reconocer las voces de cualquier clip
 - [x] Instalador, actualizador y novedades propios
 - [x] Avisos de versión nueva y actualización con un clic
-- [ ] Salas en línea: cada quien desde su casa
+- [x] Salas en línea: cada quien desde su casa (en pruebas)
+- [x] Instalador ligero, con lo que tú elijas
 - [ ] Votos y premios después del estreno
 
 ## 💬 ¿Algo falla o tienes una idea?
@@ -140,9 +151,11 @@ Cuéntalo en **[la sección de reportes](https://github.com/Im-ZGhosty/toma2/iss
 
 ## 🔒 Tu privacidad
 
-- Tus clips, tu voz y tus doblajes se quedan en tu PC. No hay cuentas y no se recoge ningún dato.
+- Tus clips, tu voz y tus doblajes se quedan en tu PC, salvo que juegues en línea. No hay cuentas y no se recoge ningún dato.
 - La transcripción, la traducción y la separación de voces funcionan sin internet.
-- Al abrirse, Toma 2 mira en GitHub si hay una versión nueva y la baja. Es lo único para lo que usa internet, y no manda tus clips, tu voz ni tus escenas.
+- **En una sala en línea**, la escena, las tomas que envías, tu nombre y tu foto (si la pones) llegan a quienes están en esa sala. Van cifradas. Los equipos se conectan entre sí, así que esas personas pueden ver tu dirección de internet (IP): comparte el código solo con gente de confianza.
+- Para encontrarse, los equipos usan los servidores públicos de [iroh](https://github.com/n0-computer/iroh). Si no logran conectarse directamente, los datos pasan por ellos, también cifrados.
+- Toma 2 descarga de GitHub las versiones nuevas y las herramientas que elijas. Al hacerlo no manda tus clips, tu voz ni tus escenas.
 
 ## 🎞️ Sobre los clips
 
@@ -161,6 +174,7 @@ Hecho con [Tauri](https://github.com/tauri-apps/tauri) (MIT o Apache 2.0), Rust 
 | Transcribir | [whisper.cpp](https://github.com/ggml-org/whisper.cpp) y el modelo [Whisper large-v3-turbo](https://github.com/openai/whisper) de OpenAI | MIT |
 | Separar voz y fondo | [Sherpa-ONNX](https://github.com/k2-fsa/sherpa-onnx) y el modelo UVR-MDX-NET Voc FT, de [Ultimate Vocal Remover](https://github.com/Anjok07/ultimatevocalremovergui) y su comunidad | Apache 2.0 (motor) |
 | Reconocer voces | Modelo ResNet34-LM de [WeSpeaker](https://github.com/wenet-e2e/wespeaker) | CC BY 4.0 |
+| Salas en línea | [iroh](https://github.com/n0-computer/iroh) | MIT o Apache 2.0 |
 | Traducir | [CTranslate2](https://github.com/OpenNMT/CTranslate2), [SentencePiece](https://github.com/google/sentencepiece) y modelos de [Argos Translate](https://github.com/argosopentech/argos-translate), entrenados con datos de [OPUS](https://opus.nlpl.eu) | MIT y Apache 2.0 |
 
 Tipografías [Outfit](https://github.com/Outfitio/Outfit-Fonts), [Inter](https://github.com/rsms/inter) y [Courier Prime](https://github.com/quoteunquoteapps/CourierPrime) (SIL Open Font License).
