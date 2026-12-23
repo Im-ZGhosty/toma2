@@ -113,7 +113,7 @@ La escena entera con sus voces, la música y los efectos del clip. También pued
 > [!NOTE]
 > El paso 2 evita el aviso «Windows protegió su PC», que sale porque Toma 2 todavía no tiene firma digital. Si ya te apareció, pulsa **Más información** y luego **Ejecutar de todas formas**.
 
-**¿Ya la tienes?** Cierra Toma 2, baja el archivo que termina en `actualizador.exe` y ábrelo. Tus escenas siguen en su sitio.
+**¿Ya la tienes?** Desde la 0.3.1 se actualiza sola: cuando hay versión nueva, asoma una entrada dorada en el lobby. Ábrela y pulsa **Actualizar**. Si tienes la 0.3.0, cierra Toma 2, baja el archivo que termina en `actualizador.exe` y ábrelo. Tus escenas siguen en su sitio.
 
 **¿Quieres quitarla?** Está en **Configuración › Aplicaciones**, como cualquier otra. Tus escenas se quedan, salvo que marques que también se borren.
 
@@ -130,7 +130,7 @@ Preparar una escena usa bastante el procesador. Un clip de 20 segundos tarda má
 
 - [x] Reconocer las voces de cualquier clip
 - [x] Instalador, actualizador y novedades propios
-- [ ] Avisos de versión nueva y actualización con un clic
+- [x] Avisos de versión nueva y actualización con un clic
 - [ ] Salas en línea: cada quien desde su casa
 - [ ] Votos y premios después del estreno
 
@@ -142,6 +142,7 @@ Cuéntalo en **[la sección de reportes](https://github.com/Im-ZGhosty/toma2/iss
 
 - Tus clips, tu voz y tus doblajes se quedan en tu PC. No hay cuentas y no se recoge ningún dato.
 - La transcripción, la traducción y la separación de voces funcionan sin internet.
+- Al abrirse, Toma 2 mira en GitHub si hay una versión nueva y la baja. Es lo único para lo que usa internet, y no manda tus clips, tu voz ni tus escenas.
 
 ## 🎞️ Sobre los clips
 
