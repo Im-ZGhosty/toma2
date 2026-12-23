@@ -1,0 +1,48 @@
+name: 🎬 Algo falló
+description: Toma 2 no hizo lo que esperabas.
+title: "[Error] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: que-paso
+    attributes:
+      label: ¿Qué pasó?
+      description: Cuenta qué viste y qué esperabas. Si salió un mensaje, cópialo.
+    validations:
+      required: true
+  - type: dropdown
+    id: pantalla
+    attributes:
+      label: ¿En qué pantalla estabas?
+      options:
+        - Instalar, actualizar o quitar
+        - Lobby
+        - Prueba del micro
+        - Taquilla
+        - Guion
+        - Rodaje
+        - Estreno
+        - Otra
+    validations:
+      required: true
+  - type: textarea
+    id: pasos
+    attributes:
+      label: ¿Qué hiciste justo antes?
+      placeholder: |
+        1. Abrí un clip de 40 segundos
+        2. Pulsé «Preparar escena»
+        3. Se quedó en 60 %
+  - type: input
+    id: version
+    attributes:
+      label: Versión de Toma 2
+      description: La ves en «Novedades», en el lobby.
+      placeholder: "0.3"
+    validations:
+      required: true
+  - type: textarea
+    id: captura
+    attributes:
+      label: Captura o video
+      description: Arrástralo aquí. Esta página es pública, así que revisa que no salga nada privado.

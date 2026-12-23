@@ -1,0 +1,177 @@
+<div align="center">
+
+<img src="docs/banner.gif" alt="Toma 2: escenas de cine, con tu voz" width="100%">
+
+<br>
+
+<a href="https://github.com/Im-ZGhosty/toma2/releases"><img src="https://img.shields.io/github/v/release/Im-ZGhosty/toma2?include_prereleases&style=for-the-badge&color=F3B54A&labelColor=15121C&label=versi%C3%B3n" alt="Versión"></a>
+<img src="https://img.shields.io/badge/Windows-10%20%7C%2011-9484D6?style=for-the-badge&labelColor=15121C" alt="Windows 10 y 11">
+<img src="https://img.shields.io/badge/precio-gratis-7FD69A?style=for-the-badge&labelColor=15121C" alt="Gratis">
+<a href="https://github.com/Im-ZGhosty/toma2/releases"><img src="https://img.shields.io/github/downloads/Im-ZGhosty/toma2/total?style=for-the-badge&color=EF9AD6&labelColor=15121C&label=descargas" alt="Descargas"></a>
+
+<br><br>
+
+<a href="https://github.com/Im-ZGhosty/toma2/releases"><img src="https://img.shields.io/badge/🎟️_Descargar-Toma_2-F3B54A?style=for-the-badge&labelColor=15121C" height="42" alt="Descargar Toma 2"></a>
+
+<br><br>
+
+<sub>Creado por <b>ImZGhosty</b> · versión de prueba</sub>
+
+</div>
+
+---
+
+## 🎬 ¿Qué es Toma 2?
+
+Toma 2 es un juego para doblar escenas entre amigos. Eliges un clip, se reparten los personajes, cada quien graba su voz y al final ven juntos el estreno.
+
+La app hace la parte pesada: saca el guion del clip, separa las voces del fondo y te marca cuándo entrar. Tú pones la voz (y las ganas de hacer el ridículo).
+
+Todo ocurre en tu PC. No hay cuentas y tus clips no se suben a ningún sitio.
+
+## 🍿 Cómo se juega
+
+| | Etapa | Qué pasa |
+|:-:|---|---|
+| 🎟️ | **Taquilla** | Traes un clip y eliges qué tramo quieres doblar. |
+| 📜 | **Guion** | La app escribe las frases y encuentra quién dice cada una. Tú corriges y repartes. |
+| 🎙️ | **Rodaje** | Escuchas la frase, cuenta atrás, ¡acción! Repites hasta que quede. |
+| 🌟 | **Estreno** | Se apagan las luces y ven la escena con sus voces. Luego la guardas en MP4. |
+
+## 📸 Así se ve
+
+### Tu cartelera
+
+Cada escena es una ficha con su póster, por dónde ibas y quién la dobló. Pásalas con la rueda del ratón, arrastrando o con las flechas.
+
+<div align="center">
+<img src="docs/demo-lobby.gif" alt="El lobby de Toma 2: pasar las fichas de varias escenas" width="88%">
+</div>
+
+### La app reconoce las voces
+
+Pulsa «Por turnos» y Toma 2 junta las frases de cada voz. Escribe un nombre y quedan marcadas todas las suyas. Después dices quién hace de quién.
+
+<div align="center">
+<img src="docs/demo-voces.gif" alt="Buscar las voces de la escena, ponerles nombre y repartirlas entre dos personas" width="88%">
+</div>
+
+### Luces, cámara, ¡tu voz!
+
+Cuenta atrás con claqueta, la letra se ilumina cuando toca y tu onda se dibuja encima de la original.
+
+<div align="center">
+<img src="docs/demo-rodaje.gif" alt="Grabar una frase con cuenta atrás, letra iluminada y la onda de la voz" width="88%">
+</div>
+
+### El estreno
+
+La escena entera con sus voces, la música y los efectos del clip. También puedes comparar con el original.
+
+<div align="center">
+<img src="docs/demo-estreno.gif" alt="Ver el estreno de la escena doblada" width="88%">
+</div>
+
+### Y un poco más
+
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="docs/guion.png" alt="Pantalla de Guion"><br><sub><b>Guion</b>: video, frases y línea de tiempo a la vista</sub></td>
+    <td align="center" width="50%"><img src="docs/comparar.png" alt="Comparar tomas en modo Matinal"><br><sub><b>Compara tus tomas</b>: si entraste a tiempo y cómo fue tu tono</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/matinal.png" alt="Lobby en modo Matinal"><br><sub><b>Modo Matinal</b>: para quien prefiere la luz del día</sub></td>
+    <td align="center"><img src="docs/novedades.png" alt="Cartel con las novedades"><br><sub><b>Novedades</b>: cada versión estrena su propio cartel</sub></td>
+  </tr>
+</table>
+
+<sub>Las escenas de las imágenes, «El último nacho» y compañía, son originales y se dibujaron para esta página. Las voces de la demostración son sintéticas.</sub>
+
+## ✨ Lo que puedes hacer
+
+- **Solo o con hasta ocho personas** en el mismo PC. La app avisa a quién le toca el micro.
+- **Doblar a un solo personaje:** los demás conservan su voz original.
+- **Usar casi cualquier clip:** MP4, MKV o WebM, y también los ZIP de doblaje ya preparados.
+- **Traducir el guion al español** desde inglés, portugués o japonés, sin conexión.
+- **Repetir sin miedo:** guarda varias tomas de cada frase, compáralas y quédate con la mejor.
+- **Grabar otra versión** de la misma escena con otra gente, sin perder la primera.
+- **Jugar con un amigo por Discord:** elige por dónde entra su voz y la app corrige su retraso.
+- **Calibrar tu micro en tres pasos**, para que tu voz quede en su sitio.
+- **Exportar a MP4** con el volumen de las voces y del fondo a tu gusto.
+- **Cerrar cuando quieras:** todo se guarda solo.
+
+## 🎟️ Instalar
+
+1. Entra en **[la página de descargas](https://github.com/Im-ZGhosty/toma2/releases)** y baja `Toma2-<versión>-instalador.exe`. Pesa cerca de 1 GB porque trae todo lo que necesita para funcionar sin internet.
+2. Antes de abrirlo, haz clic derecho sobre él, elige **Propiedades**, marca **Desbloquear** y pulsa **Aceptar**.
+3. Ábrelo y pulsa **Instalar**. No pide permisos de administrador.
+
+<div align="center">
+<img src="docs/demo-instalador.gif" alt="El instalador de Toma 2, con forma de entrada de cine" width="75%">
+</div>
+
+> [!NOTE]
+> El paso 2 evita el aviso «Windows protegió su PC», que sale porque Toma 2 todavía no tiene firma digital. Si ya te apareció, pulsa **Más información** y luego **Ejecutar de todas formas**.
+
+**¿Ya la tienes?** Cierra Toma 2, baja el archivo que termina en `actualizador.exe` y ábrelo. Tus escenas siguen en su sitio.
+
+**¿Quieres quitarla?** Está en **Configuración › Aplicaciones**, como cualquier otra. Tus escenas se quedan, salvo que marques que también se borren.
+
+## 💻 Qué necesitas
+
+- Windows 10 u 11 de 64 bits.
+- Unos 3 GB libres.
+- Un micrófono, y mejor con audífonos.
+- Un clip corto: entre 30 segundos y 2 minutos va perfecto.
+
+Preparar una escena usa bastante el procesador. Un clip de 20 segundos tarda más o menos un minuto y medio, según tu PC.
+
+## 🗺️ Próximas funciones
+
+- [x] Reconocer las voces de cualquier clip
+- [x] Instalador, actualizador y novedades propios
+- [ ] Avisos de versión nueva y actualización con un clic
+- [ ] Salas en línea: cada quien desde su casa
+- [ ] Votos y premios después del estreno
+
+## 💬 ¿Algo falla o tienes una idea?
+
+Cuéntalo en **[la sección de reportes](https://github.com/Im-ZGhosty/toma2/issues)**. Si es un fallo, di en qué pantalla estabas y, si puedes, añade una captura.
+
+## 🔒 Tu privacidad
+
+- Tus clips, tu voz y tus doblajes se quedan en tu PC. No hay cuentas y no se recoge ningún dato.
+- La transcripción, la traducción y la separación de voces funcionan sin internet.
+
+## 🎞️ Sobre los clips
+
+Toma 2 no incluye películas ni series. Los clips que uses son de sus dueños: juega con ellos entre amigos y pide permiso antes de publicar un doblaje.
+
+<details>
+<summary><b>Detalles técnicos y créditos</b></summary>
+
+<br>
+
+Hecho con [Tauri](https://github.com/tauri-apps/tauri) (MIT o Apache 2.0), Rust y [React](https://github.com/facebook/react) (MIT).
+
+| Para | Usa | Licencia |
+|---|---|---|
+| Video y audio | [FFmpeg](https://ffmpeg.org) 7.1.1, compilado por [Gyan Doshi](https://www.gyan.dev/ffmpeg/builds/) | GPL v3 · [código fuente](https://github.com/FFmpeg/FFmpeg/tree/n7.1.1) |
+| Transcribir | [whisper.cpp](https://github.com/ggml-org/whisper.cpp) y el modelo [Whisper large-v3-turbo](https://github.com/openai/whisper) de OpenAI | MIT |
+| Separar voz y fondo | [Sherpa-ONNX](https://github.com/k2-fsa/sherpa-onnx) y el modelo UVR-MDX-NET Voc FT, de [Ultimate Vocal Remover](https://github.com/Anjok07/ultimatevocalremovergui) y su comunidad | Apache 2.0 (motor) |
+| Reconocer voces | Modelo ResNet34-LM de [WeSpeaker](https://github.com/wenet-e2e/wespeaker) | CC BY 4.0 |
+| Traducir | [CTranslate2](https://github.com/OpenNMT/CTranslate2), [SentencePiece](https://github.com/google/sentencepiece) y modelos de [Argos Translate](https://github.com/argosopentech/argos-translate), entrenados con datos de [OPUS](https://opus.nlpl.eu) | MIT y Apache 2.0 |
+
+Tipografías [Outfit](https://github.com/Outfitio/Outfit-Fonts), [Inter](https://github.com/rsms/inter) y [Courier Prime](https://github.com/quoteunquoteapps/CourierPrime) (SIL Open Font License).
+
+En este repositorio están las descargas y esta página. El código de Toma 2 es privado.
+
+</details>
+
+<br>
+
+<div align="center">
+
+**¡Corten! Se queda.** 🎬
+
+</div>
