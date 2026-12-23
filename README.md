@@ -90,7 +90,7 @@ La escena entera con sus voces, la música y los efectos del clip. También pued
 ## ✨ Lo que puedes hacer
 
 - **Solo o con hasta ocho personas** en el mismo PC. La app avisa a quién le toca el micro.
-- **Salas en línea, en pruebas:** abres una sala, pasas el código y graban por turnos, cada quien en su casa. El estreno empieza a la vez para todos.
+- **Salas en línea, en pruebas:** abres una sala, pasas el código y graban desde su casa, por turnos o todos a la vez. La escena puede salir de tu biblioteca o de un ZIP, y el estreno empieza a la vez para todos.
 - **Doblar a un solo personaje:** los demás conservan su voz original.
 - **Usar casi cualquier clip:** MP4, MKV o WebM, y también los ZIP de doblaje ya preparados.
 - **Traducir el guion al español** desde inglés, portugués o japonés, sin conexión.
