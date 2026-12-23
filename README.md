@@ -155,6 +155,7 @@ Cuéntalo en **[la sección de reportes](https://github.com/Im-ZGhosty/toma2/iss
 - La transcripción, la traducción y la separación de voces funcionan sin internet.
 - **En una sala en línea**, la escena, las tomas que envías, tu nombre y tu foto (si la pones) llegan a quienes están en esa sala. Van cifradas. Los equipos se conectan entre sí, así que esas personas pueden ver tu dirección de internet (IP): comparte el código solo con gente de confianza.
 - Para encontrarse, los equipos usan los servidores públicos de [iroh](https://github.com/n0-computer/iroh). Si no logran conectarse directamente, los datos pasan por ellos, también cifrados.
+- Si alguien tiene «Conexión lenta», la escena (hasta 64 MB) pasa por un servicio propio en Cloudflare. Sale cifrada de tu PC y la clave solo la tienen los de la sala: allí nadie puede abrirla. Se borra en dos horas como mucho. Cloudflare ve la dirección de internet de quien la sube o la baja; el servicio solo la usa para limitar los envíos por hora y no la guarda.
 - Toma 2 descarga de GitHub las versiones nuevas y las herramientas que elijas. Al hacerlo no manda tus clips, tu voz ni tus escenas.
 
 ## 🎞️ Sobre los clips
