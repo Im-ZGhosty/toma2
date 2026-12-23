@@ -1,11 +1,9 @@
 {
-  "version": "0.8.0",
-  "name": "Cada quien lo suyo",
+  "version": "0.8.1",
+  "name": "Entrega urgente",
   "highlights": [
-    "Graben todos a la vez",
-    "Trae la escena en un archivo",
-    "Lo de la sala, en su pestaña"
+    "La escena llega mucho antes"
   ],
-  "size": 29783540,
-  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSaHEzMHZHcE1oUE5zbDc0UCsvNFVYRUJKWEZUbVlrWHNuaVZUMUZvRkdIN0RSRzhZalJWS0ZRNmxEa2ljMFJ3NlpIbHNXK0dtaURTVWlJSk5JRHJyWGtXWHNnMThDQlE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDYyMTI0CWZpbGU6VG9tYTItMC44LjAtYWN0dWFsaXphZG9yLmV4ZQoybGdSd1NGcld2OWxaN1RBanF0VHJ3VlBjR1FSZ3l2Z2FhaW5qTXFvY3RBeDdNNytDeUtUZWtUVzVVdkRRYXJBc056dEtCT0RGSUt4QmMvNTNYWFRBUT09Cg=="
+  "size": 29785214,
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSaHEzMHZHcE1oUEtOQ2FWYUxZam5EZGhOLzlkYnBmSk1BYnc2clY0dVUrb3VmTzdVN0QxZGx4YVl4Q3o5bXNBNDM2MUxKdDZ0cHFJRW4xdHMxZVhUK1RBMWJWU0dqWndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDY0MzkwCWZpbGU6VG9tYTItMC44LjEtYWN0dWFsaXphZG9yLmV4ZQpUdXA1RkxxV0ZpdVBOczFKYjBZT013ZEFiYnVZMEFPMU0rajhuZWZJdUQrNUM2Ny93ektZMGtDTE1OK1hoSFR0Q3ZPTzdZZjFDSDhuUTNLV3haajNCQT09Cg=="
 }
