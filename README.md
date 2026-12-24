@@ -99,6 +99,7 @@ La escena entera con sus voces, la música y los efectos del clip. También pued
 - **Repetir sin miedo:** guarda varias tomas de cada frase, compáralas y quédate con la mejor.
 - **Varios guiones por escena:** el original, uno traducido u otro con frases cambiadas. Cada guion guarda sus rodajes, con quién grabó y cuándo.
 - **Dos personajes a la vez:** cada uno tiene su fila en la línea de tiempo y sus voces suenan juntas en el estreno.
+- **Callar a quien estorba:** mientras escribes el guion, silencia a un personaje, repite una sola frase o escúchala más despacio.
 - **Jugar con un amigo por Discord:** elige por dónde entra su voz y la app corrige su retraso.
 - **Calibrar tu micro en tres pasos**, para que tu voz quede en su sitio.
 - **Exportar a MP4** con el volumen de las voces y del fondo a tu gusto.
