@@ -1,11 +1,11 @@
 {
-  "version": "0.9.0",
-  "name": "Noche de premios",
+  "version": "0.10.0",
+  "name": "Cada cosa en su sala",
   "highlights": [
-    "Grita desde tu butaca",
-    "Voten la mejor actuación y el mejor desastre",
-    "Una entrega con redoble"
+    "Inicio, Biblioteca y Configuración",
+    "Tus preferencias, juntas",
+    "Entra a la sala aunque haya versión nueva"
   ],
-  "size": 29726682,
-  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSaHEzMHZHcE1oUE1QQzM3YmFFeFRxakg1LzN3aHdoYVZMYWYvWW1rTWcxNm12QkZiWndKMVNOcFQ1bU5aV1ppdGRQMGFCWG1DZEk3QVZmRVdZSjY3WVlLYW5vM3RKVVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDcxMDEwCWZpbGU6VG9tYTItMC45LjAtYWN0dWFsaXphZG9yLmV4ZQpyc3E0UTkrdkozdFM4ZytFWk1rSGNZeThMUmdvUUZZd1I0WWs3TGRNK2Y0WkVEQXNXQjBOWEp2YnJtem9hQURuSWQ0aVpMTW54RzVwZkkzVW82b1VCQT09Cg=="
+  "size": 29951721,
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSaHEzMHZHcE1oUEYySkVUd2lxQi8rbHA0R0dIbndMY2dBRTZDSWlXdmdTUU5EKzhVNHBFWnVmcVFzZjdndWJTR3g2emNreDRxZHhiZ2dxQXJ3SFFMekZkK2hHVFJIalEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDczNDY5CWZpbGU6VG9tYTItMC4xMC4wLWFjdHVhbGl6YWRvci5leGUKSGk5Y3lPTGdYYmZKbkpBTzY2RnVMNFVXRzR5NW90d2tHbmp1NnVUa2ZyQXQvUm9VRjBoRWZ3SWpZdUZwTkNYY3pKT1B3bVpCOVgyaWJUWjZNMm15QUE9PQo="
 }
