@@ -127,7 +127,7 @@ Si se va el internet, sigue solo desde donde iba. Lo que dejes fuera te lo ofrec
 > [!NOTE]
 > El paso 2 evita el aviso “Windows protegió su PC”, que sale porque Toma 2 todavía no tiene firma digital. Si ya te apareció, pulsa **Más información** y luego **Ejecutar de todas formas**.
 
-**¿Ya la tienes?** Desde la 0.3.1 se actualiza sola: cuando hay versión nueva, asoma una entrada dorada en Inicio. Ábrela y pulsa **Actualizar**. Si tienes la 0.3.0, cierra Toma 2, baja el archivo que termina en `actualizador.exe` y ábrelo. Tus escenas siguen en su sitio.
+**¿Ya la tienes?** Desde la 0.3.1 se actualiza sola: cuando hay versión nueva, asoma una entrada dorada. Ábrela y pulsa **Actualizar**. También puedes buscarla en **Configuración › Acerca de**. Si tienes la 0.3.0, cierra Toma 2, baja el archivo que termina en `actualizador.exe` y ábrelo. Tus escenas siguen en su sitio.
 
 **¿Quieres quitarla?** Está en **Configuración › Aplicaciones**, como cualquier otra. Tus escenas se quedan, salvo que marques que también se borren.
 
@@ -148,6 +148,7 @@ Preparar una escena usa bastante el procesador. Un clip de 20 segundos tarda má
 - [x] Salas en línea: cada quien desde su casa (en pruebas)
 - [x] Instalador ligero, con lo que tú elijas
 - [x] Votos y premios después del estreno
+- [x] Ruleta de voces: a cada quien le toca un efecto y suena en el estreno
 
 ## 💬 ¿Algo falla o tienes una idea?
 
