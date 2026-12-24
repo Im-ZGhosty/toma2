@@ -97,7 +97,8 @@ La escena entera con sus voces, la música y los efectos del clip. También pued
 - **Usar casi cualquier clip:** MP4, MKV o WebM, y también los ZIP de doblaje ya preparados.
 - **Traducir el guion al español** desde inglés, portugués o japonés, sin conexión.
 - **Repetir sin miedo:** guarda varias tomas de cada frase, compáralas y quédate con la mejor.
-- **Grabar otra versión** de la misma escena con otra gente, sin perder la primera.
+- **Varios guiones por escena:** el original, uno traducido u otro con frases cambiadas. Cada guion guarda sus rodajes, con quién grabó y cuándo.
+- **Dos personajes a la vez:** cada uno tiene su fila en la línea de tiempo y sus voces suenan juntas en el estreno.
 - **Jugar con un amigo por Discord:** elige por dónde entra su voz y la app corrige su retraso.
 - **Calibrar tu micro en tres pasos**, para que tu voz quede en su sitio.
 - **Exportar a MP4** con el volumen de las voces y del fondo a tu gusto.
