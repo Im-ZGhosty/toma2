@@ -45,7 +45,7 @@ Pueden jugar en el mismo PC o cada quien desde su casa, en una sala con código.
 Cada escena es una ficha con su póster, por dónde ibas y quién la dobló. Pásalas con la rueda del ratón, arrastrando o con las flechas.
 
 <div align="center">
-<img src="docs/demo-lobby.gif" alt="El lobby de Toma 2: pasar las fichas de varias escenas" width="88%">
+<img src="docs/demo-lobby.gif" alt="La cartelera de Toma 2: pasar las fichas de varias escenas" width="88%">
 </div>
 
 ### La app reconoce las voces
@@ -80,7 +80,7 @@ La escena entera con sus voces, la música y los efectos del clip. También pued
     <td align="center" width="50%"><img src="docs/comparar.png" alt="Comparar tomas en modo Matinal"><br><sub><b>Compara tus tomas</b>: si entraste a tiempo y cómo fue tu tono</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/matinal.png" alt="Lobby en modo Matinal"><br><sub><b>Modo Matinal</b>: para quien prefiere la luz del día</sub></td>
+    <td align="center"><img src="docs/matinal.png" alt="Toma 2 en modo Matinal"><br><sub><b>Modo Matinal</b>: para quien prefiere la luz del día</sub></td>
     <td align="center"><img src="docs/novedades.png" alt="Cartel con las novedades"><br><sub><b>Novedades</b>: cada versión estrena su propio cartel</sub></td>
   </tr>
 </table>
@@ -92,6 +92,7 @@ La escena entera con sus voces, la música y los efectos del clip. También pued
 - **Solo o con hasta ocho personas** en el mismo PC. La app avisa a quién le toca el micro.
 - **Salas en línea, en pruebas:** abres una sala, pasas el código y graban desde su casa, por turnos o todos a la vez. La escena puede salir de tu biblioteca o de un ZIP, y el estreno empieza a la vez para todos.
 - **Reacciones y premios:** grita “¡Bravo!” desde tu butaca y, al acabar, voten la mejor actuación y el mejor desastre. La entrega va con foco y redoble.
+- **Todo en su sitio:** Inicio para jugar, Biblioteca para lo guardado y Configuración para tus preferencias.
 - **Doblar a un solo personaje:** los demás conservan su voz original.
 - **Usar casi cualquier clip:** MP4, MKV o WebM, y también los ZIP de doblaje ya preparados.
 - **Traducir el guion al español** desde inglés, portugués o japonés, sin conexión.
@@ -124,7 +125,7 @@ Si se va el internet, sigue solo desde donde iba. Lo que dejes fuera te lo ofrec
 > [!NOTE]
 > El paso 2 evita el aviso “Windows protegió su PC”, que sale porque Toma 2 todavía no tiene firma digital. Si ya te apareció, pulsa **Más información** y luego **Ejecutar de todas formas**.
 
-**¿Ya la tienes?** Desde la 0.3.1 se actualiza sola: cuando hay versión nueva, asoma una entrada dorada en el lobby. Ábrela y pulsa **Actualizar**. Si tienes la 0.3.0, cierra Toma 2, baja el archivo que termina en `actualizador.exe` y ábrelo. Tus escenas siguen en su sitio.
+**¿Ya la tienes?** Desde la 0.3.1 se actualiza sola: cuando hay versión nueva, asoma una entrada dorada en Inicio. Ábrela y pulsa **Actualizar**. Si tienes la 0.3.0, cierra Toma 2, baja el archivo que termina en `actualizador.exe` y ábrelo. Tus escenas siguen en su sitio.
 
 **¿Quieres quitarla?** Está en **Configuración › Aplicaciones**, como cualquier otra. Tus escenas se quedan, salvo que marques que también se borren.
 
