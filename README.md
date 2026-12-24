@@ -50,7 +50,7 @@ Cada escena es una ficha con su póster, por dónde ibas y quién la dobló. Pá
 
 ### La app reconoce las voces
 
-Pulsa «Por turnos» y Toma 2 junta las frases de cada voz. Escribe un nombre y quedan marcadas todas las suyas. Después dices quién hace de quién.
+Pulsa “Por turnos” y Toma 2 junta las frases de cada voz. Escribe un nombre y quedan marcadas todas las suyas. Después dices quién hace de quién.
 
 <div align="center">
 <img src="docs/demo-voces.gif" alt="Buscar las voces de la escena, ponerles nombre y repartirlas entre dos personas" width="88%">
@@ -85,12 +85,13 @@ La escena entera con sus voces, la música y los efectos del clip. También pued
   </tr>
 </table>
 
-<sub>Las escenas de las imágenes, «El último nacho» y compañía, son originales y se dibujaron para esta página. Las voces de la demostración son sintéticas.</sub>
+<sub>Las escenas de las imágenes, “El último nacho” y compañía, son originales y se dibujaron para esta página. Las voces de la demostración son sintéticas.</sub>
 
 ## ✨ Lo que puedes hacer
 
 - **Solo o con hasta ocho personas** en el mismo PC. La app avisa a quién le toca el micro.
 - **Salas en línea, en pruebas:** abres una sala, pasas el código y graban desde su casa, por turnos o todos a la vez. La escena puede salir de tu biblioteca o de un ZIP, y el estreno empieza a la vez para todos.
+- **Reacciones y premios:** grita “¡Bravo!” desde tu butaca y, al acabar, voten la mejor actuación y el mejor desastre. La entrega va con foco y redoble.
 - **Doblar a un solo personaje:** los demás conservan su voz original.
 - **Usar casi cualquier clip:** MP4, MKV o WebM, y también los ZIP de doblaje ya preparados.
 - **Traducir el guion al español** desde inglés, portugués o japonés, sin conexión.
@@ -121,7 +122,7 @@ Si se va el internet, sigue solo desde donde iba. Lo que dejes fuera te lo ofrec
 </div>
 
 > [!NOTE]
-> El paso 2 evita el aviso «Windows protegió su PC», que sale porque Toma 2 todavía no tiene firma digital. Si ya te apareció, pulsa **Más información** y luego **Ejecutar de todas formas**.
+> El paso 2 evita el aviso “Windows protegió su PC”, que sale porque Toma 2 todavía no tiene firma digital. Si ya te apareció, pulsa **Más información** y luego **Ejecutar de todas formas**.
 
 **¿Ya la tienes?** Desde la 0.3.1 se actualiza sola: cuando hay versión nueva, asoma una entrada dorada en el lobby. Ábrela y pulsa **Actualizar**. Si tienes la 0.3.0, cierra Toma 2, baja el archivo que termina en `actualizador.exe` y ábrelo. Tus escenas siguen en su sitio.
 
@@ -143,7 +144,7 @@ Preparar una escena usa bastante el procesador. Un clip de 20 segundos tarda má
 - [x] Avisos de versión nueva y actualización con un clic
 - [x] Salas en línea: cada quien desde su casa (en pruebas)
 - [x] Instalador ligero, con lo que tú elijas
-- [ ] Votos y premios después del estreno
+- [x] Votos y premios después del estreno
 
 ## 💬 ¿Algo falla o tienes una idea?
 
@@ -153,9 +154,9 @@ Cuéntalo en **[la sección de reportes](https://github.com/Im-ZGhosty/toma2/iss
 
 - Tus clips, tu voz y tus doblajes se quedan en tu PC, salvo que juegues en línea. No hay cuentas y no se recoge ningún dato.
 - La transcripción, la traducción y la separación de voces funcionan sin internet.
-- **En una sala en línea**, la escena, las tomas que envías, tu nombre y tu foto (si la pones) llegan a quienes están en esa sala. Van cifradas. Los equipos se conectan entre sí, así que esas personas pueden ver tu dirección de internet (IP): comparte el código solo con gente de confianza.
+- **En una sala en línea**, la escena, las tomas que envías, tus reacciones, tu voto, tu nombre y tu foto (si la pones) llegan a quienes están en esa sala. Van cifradas. Los equipos se conectan entre sí, así que esas personas pueden ver tu dirección de internet (IP): comparte el código solo con gente de confianza.
 - Para encontrarse, los equipos usan los servidores públicos de [iroh](https://github.com/n0-computer/iroh). Si no logran conectarse directamente, los datos pasan por ellos, también cifrados.
-- Si alguien tiene «Conexión lenta», la escena (hasta 64 MB) pasa por un servicio propio en Cloudflare. Sale cifrada de tu PC y la clave solo la tienen los de la sala: allí nadie puede abrirla. Se borra en dos horas como mucho. Cloudflare ve la dirección de internet de quien la sube o la baja; el servicio solo la usa para limitar los envíos por hora y no la guarda.
+- Si alguien tiene “Conexión lenta”, la escena (hasta 64 MB) pasa por un servicio propio en Cloudflare. Sale cifrada de tu PC y la clave solo la tienen los de la sala: allí nadie puede abrirla. Se borra en dos horas como mucho. Cloudflare ve la dirección de internet de quien la sube o la baja; el servicio solo la usa para limitar los envíos por hora y no la guarda.
 - Toma 2 descarga de GitHub las versiones nuevas y las herramientas que elijas. Al hacerlo no manda tus clips, tu voz ni tus escenas.
 
 ## 🎞️ Sobre los clips
