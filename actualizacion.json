@@ -1,9 +1,11 @@
 {
-  "version": "0.13.1",
-  "name": "Dos voces, una grabación",
+  "version": "0.14.0",
+  "name": "Ruleta de voces",
   "highlights": [
-    "Te avisa si no se pueden separar"
+    "Elige una entrada y reza",
+    "También en línea",
+    "Las versiones nuevas, al momento"
   ],
-  "size": 29998672,
-  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSaHEzMHZHcE1oUE5yQUV1V1owNjBRS2YycVNLNjZFd01pSFIwVjJSa1FHWE5mSmxGRlhtb3pCbVREcVBJTnE2K3QzczM3YTVweUxzUmdBRGxlaG9pQkFRUlJWazdwOUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTE4NzQzCWZpbGU6VG9tYTItMC4xMy4xLWFjdHVhbGl6YWRvci5leGUKT0pMWW1ENWtIWEw3THRnY04wMWhNTS9LNjIvMmh3Q2RDT21GSzVYTzVTUTZrUHkvR25Fai9xWnAyNEN6YUNxR3p3Zm1GZ2M3Ukx3cmZRa2ZrWVJMQ0E9PQo="
+  "size": 30415201,
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSaHEzMHZHcE1oUEk5K2NhMVRoVU5XaTVmSEZKMVV5YUhpbThXZk9EaVFycWVSaGM1YnZFeWY0eTNmL2xsTVJnNjNHc1lDWGxTQ2FNL1hRWVBLNmp2TVp4QVhhRDBpU3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTIzNDg5CWZpbGU6VG9tYTItMC4xNC4wLWFjdHVhbGl6YWRvci5leGUKSTJYK1Z2Z0hPSzRCdFhGTERwWnJiRndxTmNaR3pxTkg5QUMybC9OcXdHVC9wNVNaelE1VjdZRGl2dFlqTG8wVE16eUQvMnh5SmZZbzlaVmZUZ244QWc9PQo="
 }
