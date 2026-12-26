@@ -149,6 +149,7 @@ Preparar una escena usa bastante el procesador. Un clip de 20 segundos tarda má
 - [x] Instalador ligero, con lo que tú elijas
 - [x] Votos y premios después del estreno
 - [x] Ruleta de voces: a cada quien le toca un efecto y suena en el estreno
+- [x] Improvisación: con el guion tapado, se inventan la escena a partir de un tema
 
 ## 💬 ¿Algo falla o tienes una idea?
 
