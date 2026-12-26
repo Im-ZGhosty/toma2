@@ -150,6 +150,7 @@ Preparar una escena usa bastante el procesador. Un clip de 20 segundos tarda má
 - [x] Votos y premios después del estreno
 - [x] Ruleta de voces: a cada quien le toca un efecto y suena en el estreno
 - [x] Improvisación: con el guion tapado, se inventan la escena a partir de un tema
+- [x] Teléfono descompuesto: cada frase pasa por todos y se estrena la última versión
 
 ## 💬 ¿Algo falla o tienes una idea?
 
@@ -159,7 +160,7 @@ Cuéntalo en **[la sección de reportes](https://github.com/Im-ZGhosty/toma2/iss
 
 - Tus clips, tu voz y tus doblajes se quedan en tu PC, salvo que juegues en línea. No hay cuentas y no se recoge ningún dato.
 - La transcripción, la traducción y la separación de voces funcionan sin internet.
-- **En una sala en línea**, la escena, las tomas que envías, tus reacciones, tu voto, tu nombre y tu foto (si la pones) llegan a quienes están en esa sala. Van cifradas. Los equipos se conectan entre sí, así que esas personas pueden ver tu dirección de internet (IP): comparte el código solo con gente de confianza.
+- **En una sala en línea**, la escena, las tomas que envías, lo que escribes en el teléfono descompuesto, tus reacciones, tu voto, tu nombre y tu foto (si la pones) llegan a quienes están en esa sala. Van cifradas. Los equipos se conectan entre sí, así que esas personas pueden ver tu dirección de internet (IP): comparte el código solo con gente de confianza.
 - Para encontrarse, los equipos usan los servidores públicos de [iroh](https://github.com/n0-computer/iroh). Si no logran conectarse directamente, los datos pasan por ellos, también cifrados.
 - Si alguien tiene “Conexión lenta”, la escena (hasta 64 MB) pasa por un servicio propio en Cloudflare. Sale cifrada de tu PC y la clave solo la tienen los de la sala: allí nadie puede abrirla. Se borra en dos horas como mucho. Cloudflare ve la dirección de internet de quien la sube o la baja; el servicio solo la usa para limitar los envíos por hora y no la guarda.
 - Toma 2 descarga de GitHub las versiones nuevas y las herramientas que elijas. Al hacerlo no manda tus clips, tu voz ni tus escenas.
