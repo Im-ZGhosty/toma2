@@ -1,11 +1,10 @@
 {
-  "version": "0.17.0",
-  "name": "La lata",
+  "version": "0.18.0",
+  "name": "Luces de sala",
   "highlights": [
-    "Varias escenas en un archivo",
-    "Ábrela y elige",
-    "Tus voces, solo si quieres"
+    "Tu propio tema",
+    "Retócalo a tu gusto"
   ],
-  "size": 31305356,
-  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSaHEzMHZHcE1oUEZzUkc3NW5ram5DMEpISit5elFXdWJLVEhWNmkwK2hsV1BmZlJqQXJ1WHBiWkJpVlZXN1M3TjRaMFhZaGlXOUo1a3FyY2tvbm92SXlTNDRkdm9QVHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzk1NjgyCWZpbGU6VG9tYTItMC4xNy4wLWFjdHVhbGl6YWRvci5leGUKRFdUVWN2Zm5zOGhweC9BcUhuRDArT3I0YzRoSVBXbmdSbTFhNHg0MklITzNFdm53UE14TlQyU0xQZWtWdXA1WHRDU24ydmVzTEo5TC9WR1RJOXJqQkE9PQo="
+  "size": 31310170,
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSaHEzMHZHcE1oUENuVlgwMUJvVktnRjlaRnlHVlZ6YzdwU01DYzRPT3dhbjRINUowNXpvdGlQT2Z2OXhma3JGQmdUYmQzZFdWSHFONXpFVnVvTkk2M3Z6aURGVFBRNWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDAzODc4CWZpbGU6VG9tYTItMC4xOC4wLWFjdHVhbGl6YWRvci5leGUKMlhENzJwdm9BcGlScUF6eVBDMloraDhyY09kRGJSOUEwUFZEVDNTSDlmeUNFcTVHbVZmdlh1eUd6UWYzMytKRkx5Y1NWcmZvSWdBM1dXNExpOCttQlE9PQo="
 }
