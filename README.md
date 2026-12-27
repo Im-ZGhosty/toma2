@@ -98,6 +98,7 @@ La escena entera con sus voces, la música y los efectos del clip. También pued
 - **Traducir el guion al español** desde inglés, portugués o japonés, sin conexión.
 - **Repetir sin miedo:** guarda varias tomas de cada frase, compáralas y quédate con la mejor.
 - **Varios guiones por escena:** el original, uno traducido u otro con frases cambiadas. Cada guion guarda sus rodajes, con quién grabó y cuándo.
+- **Pasar escenas a tus amigos:** mete varias en una lata, con sus guiones, y mándala como un solo archivo. Quien la abre elige cuáles se queda.
 - **Dos personajes a la vez:** cada uno tiene su fila en la línea de tiempo y sus voces suenan juntas en el estreno.
 - **Callar a quien estorba:** mientras escribes el guion, silencia a un personaje, repite una sola frase o escúchala más despacio.
 - **Jugar con un amigo por Discord:** elige por dónde entra su voz y la app corrige su retraso.
@@ -151,6 +152,7 @@ Preparar una escena usa bastante el procesador. Un clip de 20 segundos tarda má
 - [x] Ruleta de voces: a cada quien le toca un efecto y suena en el estreno
 - [x] Improvisación: con el guion tapado, se inventan la escena a partir de un tema
 - [x] Teléfono descompuesto: cada frase pasa por todos y se estrena la última versión
+- [x] La lata: varias escenas con sus guiones en un solo archivo para mandar
 
 ## 💬 ¿Algo falla o tienes una idea?
 
@@ -158,8 +160,9 @@ Cuéntalo en **[la sección de reportes](https://github.com/Im-ZGhosty/toma2/iss
 
 ## 🔒 Tu privacidad
 
-- Tus clips, tu voz y tus doblajes se quedan en tu PC, salvo que juegues en línea. No hay cuentas y no se recoge ningún dato.
+- Tus clips, tu voz y tus doblajes se quedan en tu PC, salvo que juegues en línea o mandes tú un archivo. No hay cuentas y no se recoge ningún dato.
 - La transcripción, la traducción y la separación de voces funcionan sin internet.
+- **Una lata** lleva las escenas que elijas, sus guiones y tu nombre de las salas, si lo pusiste. Tus voces solo van si activas “Incluir las tomas”.
 - **En una sala en línea**, la escena, las tomas que envías, lo que escribes en el teléfono descompuesto, tus reacciones, tu voto, tu nombre y tu foto (si la pones) llegan a quienes están en esa sala. Van cifradas. Los equipos se conectan entre sí, así que esas personas pueden ver tu dirección de internet (IP): comparte el código solo con gente de confianza.
 - Para encontrarse, los equipos usan los servidores públicos de [iroh](https://github.com/n0-computer/iroh). Si no logran conectarse directamente, los datos pasan por ellos, también cifrados.
 - Si alguien tiene “Conexión lenta”, la escena (hasta 64 MB) pasa por un servicio propio en Cloudflare. Sale cifrada de tu PC y la clave solo la tienen los de la sala: allí nadie puede abrirla. Se borra en dos horas como mucho. Cloudflare ve la dirección de internet de quien la sube o la baja; el servicio solo la usa para limitar los envíos por hora y no la guarda.
