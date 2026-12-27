@@ -99,6 +99,7 @@ La escena entera con sus voces, la música y los efectos del clip. También pued
 - **Repetir sin miedo:** guarda varias tomas de cada frase, compáralas y quédate con la mejor.
 - **Varios guiones por escena:** el original, uno traducido u otro con frases cambiadas. Cada guion guarda sus rodajes, con quién grabó y cuándo.
 - **Pasar escenas a tus amigos:** mete varias en una lata, con sus guiones, y mándala como un solo archivo. Quien la abre elige cuáles se queda.
+- **Tu propio tema:** elige una entrada con sus colores, retoca las luces y la sala, y ponle nombre.
 - **Dos personajes a la vez:** cada uno tiene su fila en la línea de tiempo y sus voces suenan juntas en el estreno.
 - **Callar a quien estorba:** mientras escribes el guion, silencia a un personaje, repite una sola frase o escúchala más despacio.
 - **Jugar con un amigo por Discord:** elige por dónde entra su voz y la app corrige su retraso.
@@ -153,6 +154,7 @@ Preparar una escena usa bastante el procesador. Un clip de 20 segundos tarda má
 - [x] Improvisación: con el guion tapado, se inventan la escena a partir de un tema
 - [x] Teléfono descompuesto: cada frase pasa por todos y se estrena la última versión
 - [x] La lata: varias escenas con sus guiones en un solo archivo para mandar
+- [x] Temas propios: la app con los colores que elijas
 
 ## 💬 ¿Algo falla o tienes una idea?
 
